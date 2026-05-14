@@ -1,0 +1,35 @@
+{
+    "Viraj": {
+        "name": "Viraj",
+        "age": 19,
+        "medicines": [
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "twice a day",
+                "stock": 2,
+                "expiry": "31-12-2026",
+                "dose_times": [
+                    "14/05/2026 10:58"
+                ]
+            },
+            {
+                "name": "Amoxyilin",
+                "dosage": "250mg",
+                "frequency": "once a day",
+                "stock": 20,
+                "expiry": "01-01-2024",
+                "dose_times": []
+            }
+        ],
+        "symptoms": [
+            "fever"
+        ],
+        "dose_log": [
+            {
+                "medicine": "Paracetamol",
+                "timestamp": "14/05/2026 10:58"
+            }
+        ]
+    }
+}
